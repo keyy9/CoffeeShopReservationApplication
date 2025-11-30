@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "421824681902",
+    "project_id": "coffeeshopreserv",
+    "storage_bucket": "coffeeshopreserv.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421824681902:android:49dae61348f4a7e38b9a3f",
+        "android_client_info": {
+          "package_name": "com.example.coffeeshopreservationapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNpPwRe7HBK7_9SmbDhLzc-6me7SmJbgU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

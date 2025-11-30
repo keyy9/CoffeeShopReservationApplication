@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">Coffee Shop Reservation</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Login to Your Account</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_button">Create New Account</string>
+    <string name="password_requirement">Password must be at least 6 characters</string>
+
+    <!-- Reservation Form -->
+    <string name="new_reservation">New Reservation</string>
+    <string name="customer_info">Customer Information</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="phone_hint">Phone Number</string>
+    <string name="reservation_details">Reservation Details</string>
+    <string name="select_table">Select Table</string>
+    <string name="select_date">Select Date</string>
+    <string name="select_time">Select Time</string>
+    <string name="next_menu">Next: Select Menu</string>
+    <string name="logout">Logout</string>
+
+    <!-- Menu Selection -->
+    <string name="menu_selection_title">Select Your Menu</string>
+    <string name="menu_subtitle">Choose your favorite coffee and pastries</string>
+    <string name="coffee_section">Coffee</string>
+    <string name="pastries_section">Pastries</string>
+    <string name="submit_reservation">Submit Reservation</string>
+    <string name="menu_note">Note: You can skip menu selection if you prefer</string>
+
+    <!-- Booking Summary -->
+    <string name="booking_success">Booking Successful!</string>
+    <string name="table_reserved">Your table has been reserved</string>
+    <string name="reservation_details_title">Reservation Details</string>
+    <string name="back_to_home">Back to Home</string>
+    <string name="new_reservation_button">Make Another Reservation</string>
+
+    <!-- Toast Messages -->
+    <string name="login_successful">Login successful!</string>
+    <string name="registration_successful">Registration successful! Please login.</string>
+    <string name="authentication_failed">Authentication failed</string>
+    <string name="registration_failed">Registration failed</string>
+    <string name="table_already_booked">Table already booked for this slot. Please choose another time or table.</string>
+    <string name="reservation_successful">Reservation successful!</string>
+    <string name="error_saving">Error saving reservation</string>
+    <string name="error_checking">Error checking availability</string>
+
+    <!-- Validation Messages -->
+    <string name="email_required">Email is required</string>
+    <string name="password_required">Password is required</string>
+    <string name="password_min_length">Password must be at least 6 characters</string>
+    <string name="name_required">Name is required</string>
+    <string name="phone_required">Phone number is required</string>
+    <string name="phone_invalid">Enter a valid phone number</string>
+
+    <!-- Menu Items -->
+    <string name="espresso">Espresso - $3.50</string>
+    <string name="latte">Latte - $4.50</string>
+    <string name="cappuccino">Cappuccino - $4.50</string>
+    <string name="mocha">Mocha - $5.00</string>
+    <string name="americano">Americano - $3.00</string>
+    <string name="croissant">Croissant - $3.00</string>
+    <string name="muffin">Blueberry Muffin - $3.50</string>
+    <string name="cookie">Chocolate Chip Cookie - $2.50</string>
+    <string name="brownie">Fudge Brownie - $4.00</string>
+    <string name="cheesecake">Cheesecake Slice - $5.50</string>
+</resources>
